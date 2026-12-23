@@ -3,7 +3,7 @@
 **Lisch** is an accessibility-focused speech-to-text and communication tool built to assist individuals managing a medical condition or speech impediment, such as a lisp.
 
 ## Project Status & Compatibility
-- **Solo Project:** Lisch is developed and maintained independently by a single creator (Thomas Hudson). Updates, bug fixes, and support are handled solo, so please be patient with response times and feature requests.
+- **Solo Project:** Lisch is developed and maintained independently by a single creator (Censored). Updates, bug fixes, and support are handled solo, so please be patient with response times and feature requests.
 - **iOS Not Tested:** Lisch has **not** been tested on iOS devices. Compatibility, layout, and speech features on iPhone or iPad are currently unverified and may not function as intended.
 
 ## Community & Conduct
