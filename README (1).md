@@ -16,5 +16,5 @@ Please read the full terms in `Licensing.txt` before downloading or using this s
 
 ## Contact
 For questions, permission requests, or constructive feedback:
-- **Creator:** Thomas Hudson
+- **Creator:** Removed As Requested By My Guardian
 - **Email:** blankboi693@gmail.com
