@@ -1,8 +1,8 @@
 LISCH SOFTWARE LICENSE AND TERMS OF USE
-Copyright (c) 2026 Thomas Hudson. All Rights Reserved.
+Copyright (c) 2026 Lisch. All Rights Reserved.
 
 1. Ownership and Copyright Claim
-The Lisch software application, including its accessibility features, speech recognition logic, text correction tools, design, and underlying code ("Lisch"), is the original work and intellectual property of Thomas Hudson (born 2011). Under United States copyright law, copyright protection belongs automatically to the creator of an original work regardless of age, and all rights are reserved by the creator (with parental or legal guardian consent where required for formal enforcement).
+The Lisch software application, including its accessibility features, speech recognition logic, text correction tools, design, and underlying code ("Lisch"), is the original work and intellectual property of Blank Boi (Date Removed). Under United States copyright law, copyright protection belongs automatically to the creator of an original work regardless of age, and all rights are reserved by the creator (with parental or legal guardian consent where required for formal enforcement).
 
 2. Permitted Personal Use and Medical Assistance Purpose
 Downloading, installing, and using Lisch is strictly limited to personal, non-commercial use. Lisch is designed solely to provide speech-to-text and communication assistance for individuals managing a medical condition or speech impediment, such as a lisp. You are granted a limited, non-exclusive, non-transferable, revocable license to use Lisch strictly for this intended personal accessibility purpose.
