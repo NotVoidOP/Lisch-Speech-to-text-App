@@ -1,0 +1,32 @@
+LISCH SOFTWARE LICENSE AND TERMS OF USE
+Copyright (c) 2026 Thomas Hudson. All Rights Reserved.
+
+1. Ownership and Copyright Claim
+The Lisch software application, including its accessibility features, speech recognition logic, text correction tools, design, and underlying code ("Lisch"), is the original work and intellectual property of Thomas Hudson (born 2011). Under United States copyright law, copyright protection belongs automatically to the creator of an original work regardless of age, and all rights are reserved by the creator (with parental or legal guardian consent where required for formal enforcement).
+
+2. Permitted Personal Use and Medical Assistance Purpose
+Downloading, installing, and using Lisch is strictly limited to personal, non-commercial use. Lisch is designed solely to provide speech-to-text and communication assistance for individuals managing a medical condition or speech impediment, such as a lisp. You are granted a limited, non-exclusive, non-transferable, revocable license to use Lisch strictly for this intended personal accessibility purpose.
+
+3. Strict Prohibition of Non-Standard Use, Spoofing, and Harm
+Because Lisch is built specifically to assist individuals with a medical speech condition, using Lisch or any software components from Lisch for any purpose outside of standard personal accessibility assistance is strictly prohibited. Without prior written permission from the copyright holder, you may NOT:
+- Edit, alter, or manipulate Lisch or its outputs to create spoofs, parodies, impersonations, or deceptive communications.
+- Use Lisch in any way intended to mock, disrupt, distort, or harm how one person communicates with another.
+- Use Lisch for commercial, business, or for-profit purposes.
+- Scrape, record, harvest, or collect speech data, voice patterns, or user inputs from Lisch.
+- Use Lisch, its outputs, or its accessibility processing to train, test, or develop artificial intelligence or machine learning models.
+- Reverse engineer, decompile, disassemble, modify, copy, or redistribute Lisch or any software components from Lisch.
+- Bypass, disable, or misuse Lisch's accessibility features for automated spam or unauthorized system control.
+
+4. Enforcement and DMCA Takedowns
+Anyone caught copying, redistributing, modifying, or using software or code from Lisch outside of these permitted terms infringes upon the creator's copyright and may face formal Digital Millennium Copyright Act (DMCA) takedown notices, account removals, and further legal action pursued by the creator and their legal guardian.
+
+5. Disclaimer of Warranty and Liability
+Lisch is provided "as is" without warranties of any kind. The creator is not liable for any damages, miscommunications, or issues resulting from the use or inability to use the software.
+
+6. Termination and Permission Requests
+Any violation of these terms automatically terminates your permission to download or use Lisch. To request written permission for any use outside this license, contact the creator:
+- Creator: Thomas Hudson
+- GitHub Handle: [Insert GitHub Handle]
+- Contact Email: [Insert Contact Email]
+
+Date: December 22, 2026
